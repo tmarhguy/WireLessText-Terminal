@@ -2,7 +2,7 @@
 
 **Embedded Systems Project - Bidirectional Wireless Communication Terminal**
 
-[![Embedded Systems](https://img.shields.io/badge/Embedded-Systems-blue.svg)](https://github.com/tmarhguy/wireless-text) [![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)](https://www.arduino.cc/) [![Hardware](https://img.shields.io/badge/Hardware-Wireless%20RF-green.svg)](https://github.com/tmarhguy/wireless-text) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![IR](https://img.shields.io/badge/Protocol-IR%20%7C%20HC--12-orange.svg)](https://github.com/tmarhguy/wireless-text) [![LCD](https://img.shields.io/badge/Display-16x2%20LCD-purple.svg)](https://github.com/tmarhguy/wireless-text)
+[![Embedded Systems](https://img.shields.io/badge/Embedded-Systems-blue.svg)](https://github.com/tmarhguy/WireLessText-Terminal) [![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)](https://www.arduino.cc/) [![Hardware](https://img.shields.io/badge/Hardware-Wireless%20RF-green.svg)](https://github.com/tmarhguy/WireLessText-Terminal) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![IR](https://img.shields.io/badge/Protocol-IR%20%7C%20HC--12-orange.svg)](https://github.com/tmarhguy/WireLessText-Terminal) [![LCD](https://img.shields.io/badge/Display-16x2%20LCD-purple.svg)](https://github.com/tmarhguy/WireLessText-Terminal)
 
 <div align="center">
 
